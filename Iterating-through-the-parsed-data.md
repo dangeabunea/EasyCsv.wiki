@@ -19,9 +19,11 @@ No! If the CSV document is made up of numbers, boolean flags, dates you can get 
 
 Let's say we want to parse the following document and access the age as a number, the employed as a boolean flag and the birthday as a date.
 
+````
 Name,Age,Employed,BirthDate
 John,25,no,1990-10-10
 Anna,30,yes,1985-01-01
+````
 
 ````java
 ...
