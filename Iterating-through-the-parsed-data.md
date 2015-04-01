@@ -21,8 +21,8 @@ Let's say we want to parse the following document and access the age as a number
 
 ````
 Name,Age,Employed,BirthDate
-John,25,no,1990-10-10
-Anna,30,yes,1985-01-01
+John,25,true,1990-10-10
+Anna,30,false,1985-01-01
 ````
 
 ````java
@@ -36,3 +36,8 @@ for (CsvRow row : document.getCsvRows()){
 }
 ````
 
+### Can I only parse boolean values from "true" or "false"?
+
+No! The getBoolean() method of the CsvColumn class can transform other values to boolean as well. 
+* _true,True,TRUE,T,yes,Yes,y,Y,1_ will be converted to a boolean true value
+* _false,False,FALSE,f,F,No,NO,n,N,0_ will be converted to a boolean false value
