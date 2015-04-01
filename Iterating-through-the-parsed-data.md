@@ -2,3 +2,13 @@ After reading a CSV document, the next step is to iterate through the informatio
 
 ### Reading columns values as String
 
+````java
+...
+CsvDocument document = CsvDocument.read(csvPath, skipHeaderConfig);
+for (CsvRow row : document .getCsvRows()){
+    System.out.println("###");
+    for(int i=0;i<row.getNumberOfColumns();i++){
+        System.out.print(row.getColumnAtIndex(i).getColumnValue());
+    }
+}
+````
