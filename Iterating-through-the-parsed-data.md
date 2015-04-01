@@ -96,3 +96,5 @@ List<Person> persons = personDocument.getCsvRows().stream()
                 .collect(Collectors.toList());
 ...
 ````
+
+Easy, right? You can also make use of the labda expression and add custom filtering as well to the mapping process, thus customizing the import process even more.
